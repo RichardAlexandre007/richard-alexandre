@@ -278,3 +278,6 @@ html.motion-ready .reveal-delay-2 { transition-delay: .18s; }
 .magenta-card h3, #magenta .project-content h3, .luxury-preview[data-theme="magenta"] h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; letter-spacing: -.035em; }
 .magenta-mark, .luxury-preview[data-theme="magenta"] .preview-symbol { font-family: "Playfair Display", Georgia, serif; font-weight: 600; }
 .luxury-preview[data-theme="magenta"] .preview-symbol span { font-family: "DM Sans", sans-serif; }
+
+.magenta-wordmark img, .luxury-preview[data-theme="magenta"] h2 img { display:block; width: min(210px, 100%); height:auto; object-fit:contain; }
+.magenta-card .magenta-wordmark { margin:18px 0 8px; }
