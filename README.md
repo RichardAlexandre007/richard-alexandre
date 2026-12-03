@@ -25,7 +25,7 @@ Plataforma full stack em desenvolvimento, com catálogo de produtos, pagamentos 
 
 **Tecnologias:** Next.js, Node.js, PostgreSQL, Mercado Pago, Railway e Better Auth.
 
-[Conhecer o Magenta](https://papermagenta.com.br/)
+[Conhecer o Magenta](https://www.papermagenta.com.br/)
 
 ## Serviços
 
