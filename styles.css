@@ -50,3 +50,16 @@ html{scroll-padding-top:24px}
 }
 @media(max-width:1099px){.nav a svg{display:none}.header-cta{padding:8px 10px}.header-cta>svg{width:18px;height:18px}.cta-copy small{display:none}}
 @media(max-width:640px){.cta-copy strong{font-size:.72rem}.nav a{white-space:nowrap}.nav{padding-bottom:5px}}
+
+
+/* Integrate sidebar and main canvas */
+@media(min-width:1100px){
+body{padding-left:252px;background:radial-gradient(ellipse at 35% 12%,#171628 0,transparent 48%),var(--bg)}
+.hero,.section,.contact-section,.site-footer{max-width:none;margin-inline:0;padding-inline:clamp(24px,3vw,56px)}
+.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);padding-block:72px 65px}
+.hero h1{font-size:clamp(2.65rem,3.6vw,4.4rem);line-height:1.13}
+.hero::before{background:radial-gradient(ellipse at var(--hero-x,50%) var(--hero-y,40%),#38316b38,transparent 68%);mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent)}
+.hero-work{width:100%;max-width:620px;justify-self:center}
+.section-heading{max-width:800px}
+}
+@media(min-width:1100px) and (max-width:1350px){.hero{grid-template-columns:minmax(0,1fr);padding-block:48px}.hero-work{max-width:none;justify-self:stretch;grid-template-columns:repeat(2,minmax(0,1fr))}.work-heading{grid-column:1/-1}.hero h1{max-width:18ch}}
