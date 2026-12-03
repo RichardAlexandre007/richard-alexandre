@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css?v=portfolio-5" />
+    <link rel="stylesheet" href="./styles.css?v=portfolio-6" />
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -47,7 +47,7 @@
         <div class="hero-copy reveal">
           <p class="availability">Disponível para novos projetos</p>
           <p class="eyebrow">Desenvolvedor independente · Full Stack</p>
-          <h1>Transformando ideias em<br /><em>soluções digitais.</em></h1>
+          <h1>Software para<br />negócios reais.<br /><em>Do código à operação.</em></h1>
           <p class="hero-text">
             Sou Richard Alexandre, estudante de Ciência da Computação. Desenvolvo aplicações web, plataformas de comércio eletrônico e sistemas de gestão, com foco em segurança e experiência do usuário.
           </p>
@@ -60,46 +60,38 @@
           </div>
 
           <div class="signal-row" aria-label="Destaques do trabalho">
-            <span>Sites de alto impacto</span>
-            <span>Sistemas com gestão</span>
-            <span>Experiência no celular</span>
+            <span>Web & desktop</span>
+            <span>Integrações e dados</span>
+            <span>Interfaces responsivas</span>
           </div>
         </div>
 
-        <aside class="showcase-panel" aria-label="Resumo visual dos projetos">
-          <div class="panel-top"><span>Projeto em foco</span><strong>02 projetos</strong></div>
-          <div class="luxury-preview" id="project-preview" aria-live="polite" aria-atomic="true" data-theme="oficina">
-            <div class="preview-symbol" aria-hidden="true">OP<span>OficinaPro</span></div>
-            <p class="preview-kicker">Desktop · Gestão automotiva</p>
-            <h2>OficinaPro</h2>
-            <p class="preview-description">Gestão para oficinas e autopeças: clientes, veículos, orçamentos, estoque e financeiro em um só sistema.</p>
-            <div class="preview-metrics"><span>Estoque</span><span>Orçamentos</span><span>Financeiro</span></div>
-            <a class="preview-link" href="#oficinapro">Conhecer o projeto <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="preview-controls" role="group" aria-label="Selecionar projeto na prévia">
-            <button class="active" type="button" data-project="oficina" aria-pressed="true" aria-controls="project-preview">OficinaPro</button>
-            <button type="button" data-project="magenta" aria-pressed="false" aria-controls="project-preview">Magenta</button>
-          </div>
+        <aside class="hero-work" aria-label="Projetos selecionados">
+          <div class="work-heading"><span>PORTFÓLIO / 01—02</span><span>PROJETOS SELECIONADOS</span></div>
+          <a class="work-tile work-office" href="#oficinapro"><span class="work-index">01 / DESKTOP</span><strong>OficinaPro</strong><span>Gestão automotiva</span><b aria-hidden="true">↗</b></a>
+          <a class="work-tile work-magenta" href="#magenta"><span class="work-index">02 / E-COMMERCE</span><img src="https://www.papermagenta.com.br/magenta-wordmark.png" alt="Magenta" width="210" height="63"><span>Papelaria & universo literário</span><b aria-hidden="true">↗</b></a>
+          <div class="work-footer"><span>React · Next.js · TypeScript</span><a href="https://github.com/RichardAlexandre007" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
         </aside>
       </section>
 
       <section class="section projects-section" id="projetos">
         <div class="section-heading reveal">
           <p class="eyebrow">Projetos em destaque</p>
-          <h2>Tecnologia que resolve<br />o dia a dia.</h2>
+          <h2>Dois projetos.<br />Desafios diferentes.</h2>
           <p>
-            Do comércio local à gestão de uma oficina, cada projeto parte de uma necessidade real do negócio.
+            Da operação de uma oficina à jornada de compra online: soluções que conectam interface, regras de negócio e dados.
           </p>
         </div>
 
         <div class="project-grid">
           <article class="project-card project-featured reveal" id="oficinapro">
-            <div class="project-art oficina-art" aria-hidden="true">
-              <div class="office-identity"><span class="office-monogram">OP</span><strong>OficinaPro<small>GESTÃO DE OFICINAS E AUTOPEÇAS</small></strong></div>
-              <div class="office-modules"><span>Clientes & veículos</span><span>Peças & estoque</span><span>Orçamentos & serviços</span><span>Financeiro & relatórios</span></div>
-              <p class="art-caption">Da recepção à gestão.</p>
-            </div>
-            <div class="project-content">
+            <div class="project-art oficina-art">
+          <div class="product-window office-window" aria-label="Ilustração conceitual do OficinaPro">
+            <div class="window-bar"><i></i><i></i><i></i><span>OficinaPro / Desktop</span></div>
+            <div class="office-ui"><div class="office-sidebar"><strong>OP <span>OficinaPro</span></strong><span class="ui-active">Visão geral</span><span>Clientes</span><span>Veículos</span><span>Estoque</span><span>Financeiro</span></div><div class="office-main"><small>GESTÃO AUTOMOTIVA</small><h4>Visão geral</h4><div class="ui-metrics"><div>Clientes<strong>Cadastro</strong></div><div>Estoque<strong>Controle</strong></div><div>Serviços<strong>Ordens</strong></div></div><div class="ui-table"><strong>Operação da oficina</strong><div><span>Recepção</span><span>Clientes e veículos</span></div><div><span>Orçamento</span><span>Peças e serviços</span></div><div><span>Financeiro</span><span>Relatórios</span></div></div></div></div>
+          </div><span class="visual-caption">Prévia conceitual · Interface desktop</span>
+        </div>
+        <div class="project-content">
               <p class="case-label">01 / Gestão automotiva</p>
               <span class="project-status">Em desenvolvimento</span>
               <h3>OficinaPro</h3>
@@ -110,10 +102,15 @@
             </div>
           </article>
           <article class="project-card project-featured reveal reveal-delay-1" id="magenta">
-            <div class="project-art magenta-art" aria-hidden="true">
-              <div class="magenta-card"><span class="magenta-mark">M</span><small>PAPELARIA · LITERATURA</small><h3 class="magenta-wordmark"><img src="https://www.papermagenta.com.br/magenta-wordmark.png" alt="Magenta" width="210" height="63" /></h3><p>Catálogo · Sacola · Pedidos</p><div class="magenta-modules"><span>Produtos</span><span>Checkout</span><span>Minha conta</span></div></div>
-            </div>
-            <div class="project-content">
+            <div class="project-art magenta-art">
+          <div class="product-window shop-window" aria-label="Ilustração conceitual do Magenta">
+            <div class="window-bar"><i></i><i></i><i></i><span>www.papermagenta.com.br</span></div>
+            <div class="shop-announcement">Papelaria & universo literário</div><div class="shop-nav"><img src="https://www.papermagenta.com.br/magenta-wordmark.png" alt="Magenta" width="125" height="38"><span>Catálogo · Minha conta</span></div>
+            <div class="shop-hero"><div><small>UM NOVO CAPÍTULO</small><h4>Ideias que ganham <em>cor.</em></h4><span class="shop-cta">Conheça a loja ↗</span></div><div class="stationery" aria-hidden="true"><div class="notebook"><span>✳</span><em>novas<br>histórias</em></div><div class="pencil"></div></div></div>
+            <div class="shop-benefits"><span>Entrega local</span><span>Retirada</span><span>Pagamento seguro</span></div>
+          </div><span class="visual-caption">Prévia conceitual · Experiência de compra</span>
+        </div>
+        <div class="project-content">
               <p class="case-label">02 / Comércio eletrônico</p>
               <span class="project-status">Em desenvolvimento</span>
               <h3 class="magenta-wordmark"><img src="https://www.papermagenta.com.br/magenta-wordmark.png" alt="Magenta" width="210" height="63" /></h3>
@@ -159,8 +156,8 @@
           </article>
           <article class="service-card reveal">
             <span>02</span>
-            <h3>Sistemas de pedidos</h3>
-            <p>Fluxos de compra, carrinho, delivery, retirada, WhatsApp e gestão simples para operação diária.</p>
+            <h3>E-commerce e integrações</h3>
+            <p>Catálogos, checkout, pagamentos, logística e gestão de pedidos em uma experiência integrada.</p>
           </article>
           <article class="service-card reveal">
             <span>03</span>
@@ -224,6 +221,6 @@
     </main>
 
     <footer class="site-footer"><span>Richard Alexandre <span class="footer-note">· Desenvolvimento sob medida</span></span><a href="#inicio">Voltar ao início ↑</a></footer>
-    <script src="./script.js?v=portfolio-5"></script>
+    <script src="./script.js?v=portfolio-6"></script>
   </body>
 </html>
