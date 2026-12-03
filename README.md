@@ -4,7 +4,6 @@
 
 Desenvolvo aplicações web, sistemas de gestão e plataformas digitais, integrando tecnologia, design e regras de negócio. Meu foco é criar soluções funcionais, com atenção à segurança, ao desempenho e à experiência do usuário.
 
-**Formação acadêmica:** graduação em Ciência da Computação em andamento.
 
 [Conheça meu portfólio online](https://richardalexandre007.github.io/richard-alexandre/)
 
@@ -61,5 +60,4 @@ Abra o arquivo `index.html` no navegador ou utilize um servidor estático local.
 
 Disponível para projetos, parcerias e oportunidades profissionais.
 
-- [GitHub](https://github.com/RichardAlexandre007)
 - [Portfólio e contato](https://richardalexandre007.github.io/richard-alexandre/#contato)
