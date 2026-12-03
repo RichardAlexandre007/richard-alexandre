@@ -133,3 +133,5 @@ if (finePointer && !reducedMotion) {
     });
   });
 }
+
+(() => { const dialog=document.getElementById("project-lightbox"); if(!dialog || typeof dialog.showModal!=="function")return; const img=dialog.querySelector("img");const caption=dialog.querySelector(".lightbox-caption");let trigger;document.querySelectorAll("a[data-lightbox]").forEach(link=>link.addEventListener("click",event=>{if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();trigger=link;img.src=link.href;img.alt=link.querySelector("img")?.alt||"Captura do projeto";caption.textContent=img.alt;dialog.showModal();}));dialog.querySelector(".lightbox-close").addEventListener("click",()=>dialog.close());dialog.addEventListener("click",event=>{if(event.target===dialog||event.target.classList.contains("lightbox-inner"))dialog.close();});dialog.addEventListener("close",()=>{img.removeAttribute("src");trigger?.focus();});})();
