@@ -22,7 +22,7 @@ Sistema desktop para oficinas e autopeças, em desenvolvimento.
 
 ### Magenta — E-commerce de papelaria e literatura
 
-Plataforma full stack em desenvolvimento, com catálogo de produtos, pagamentos via Pix e cartão, gestão de pedidos e estoque, autenticação em duas etapas e painel administrativo.
+Plataforma full stack concluída e publicada, com catálogo de produtos, pagamentos via Pix e cartão, gestão de pedidos e estoque, autenticação em duas etapas e painel administrativo.
 
 **Tecnologias:** Next.js, Node.js, PostgreSQL, Mercado Pago, Railway e Better Auth.
 
