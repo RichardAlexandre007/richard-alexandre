@@ -272,3 +272,9 @@ html.motion-ready .reveal-delay-2 { transition-delay: .18s; }
 .magenta-modules { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
 .magenta-modules span { padding: 7px 9px; border-radius: 8px; background: #fff; font-size: .7rem; }
 @media (max-width: 720px) { .magenta-art { border-right: 0; } }
+
+/* Tipografia da identidade visual Magenta */
+.magenta-card, #magenta .project-content, .luxury-preview[data-theme="magenta"] { font-family: "DM Sans", sans-serif; }
+.magenta-card h3, #magenta .project-content h3, .luxury-preview[data-theme="magenta"] h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; letter-spacing: -.035em; }
+.magenta-mark, .luxury-preview[data-theme="magenta"] .preview-symbol { font-family: "Playfair Display", Georgia, serif; font-weight: 600; }
+.luxury-preview[data-theme="magenta"] .preview-symbol span { font-family: "DM Sans", sans-serif; }
