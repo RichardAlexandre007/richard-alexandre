@@ -135,3 +135,50 @@ if (finePointer && !reducedMotion) {
 }
 
 (() => { const dialog=document.getElementById("project-lightbox"); if(!dialog || typeof dialog.showModal!=="function")return; const img=dialog.querySelector("img");const caption=dialog.querySelector(".lightbox-caption");let trigger;document.querySelectorAll("a[data-lightbox]").forEach(link=>link.addEventListener("click",event=>{if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();trigger=link;img.src=link.href;img.alt=link.querySelector("img")?.alt||"Captura do projeto";caption.textContent=img.alt;dialog.showModal();}));dialog.querySelector(".lightbox-close").addEventListener("click",()=>dialog.close());dialog.addEventListener("click",event=>{if(event.target===dialog||event.target.classList.contains("lightbox-inner"))dialog.close();});dialog.addEventListener("close",()=>{img.removeAttribute("src");trigger?.focus();});})();
+
+
+/* Pointer-reactive highlights and current section */
+(() => {
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const pointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+  const targets = document.querySelectorAll(".hero,.work-tile,.service-card,.timeline-item,.tech-grid>span,.project-card,.contact-card");
+  targets.forEach(el => {
+    let frame = 0;
+    el.addEventListener("pointermove", event => {
+      if (!pointer.matches || motion.matches || event.pointerType === "touch") return;
+      const x = event.clientX, y = event.clientY;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const rect = el.getBoundingClientRect();
+        el.style.setProperty("--spot-x", (x-rect.left)+"px");
+        el.style.setProperty("--spot-y", (y-rect.top)+"px");
+        if (el.classList.contains("hero")) {
+          el.style.setProperty("--hero-x", (100*(x-rect.left)/rect.width)+"%");
+          el.style.setProperty("--hero-y", (100*(y-rect.top)/rect.height)+"%");
+        }
+      });
+    }, {passive:true});
+    el.addEventListener("pointerleave", () => {
+      cancelAnimationFrame(frame);
+      ["--spot-x","--spot-y","--hero-x","--hero-y"].forEach(p=>el.style.removeProperty(p));
+    });
+  });
+  const links = [...document.querySelectorAll(".nav a[href^='#']")];
+  const sections = links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean).sort((a,b)=>a.offsetTop-b.offsetTop);
+  let pending = false;
+  const update = () => {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(() => {
+      const threshold = Math.min(window.innerHeight*.4,220);
+      let active = null;
+      for (const section of sections) if(section.getBoundingClientRect().top<=threshold) active=section.id;
+      if(window.scrollY>0 && window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-4) active="contato";
+      links.forEach(a=>{if(a.hash==="#"+active)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current");});
+      pending=false;
+    });
+  };
+  window.addEventListener("scroll",update,{passive:true});
+  window.addEventListener("resize",update,{passive:true});
+  update();
+})();
