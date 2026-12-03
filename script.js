@@ -7,21 +7,13 @@ const projects = {
     metrics: ["Estoque", "Orçamentos", "Financeiro"],
     anchor: "#oficinapro"
   },
-  trufas: {
-    title: "Trufas Ponta Negra",
-    symbol: "TPN",
-    label: "Web · Comércio local",
-    text: "Vitrine comercial com pedidos online, retirada ou delivery, Pix manual, WhatsApp e painel para a operação do negócio.",
-    metrics: ["Pedidos online", "Área do cliente", "Gestão"],
-    anchor: "#trufas"
-  },
-  nailflow: {
-    title: "NailFlow",
-    symbol: "NF",
-    label: "Web · Beleza e agendamentos",
-    text: "Plataforma para clientes e profissionais de unhas, com vitrine pública, catálogo de serviços, agenda e painel profissional.",
-    metrics: ["Agenda online", "Vitrine pública", "Painel"],
-    anchor: "#nailflow"
+  magenta: {
+    title: "Magenta",
+    symbol: "M",
+    label: "Web · Comércio eletrônico",
+    text: "Loja de papelaria e literatura com catálogo, pagamentos online, gestão de pedidos e painel administrativo.",
+    metrics: ["E-commerce", "Pagamentos", "Gestão"],
+    anchor: "#magenta"
   }
 };
 
