@@ -119,3 +119,6 @@ h2{font-size:clamp(1.8rem,7vw,2.5rem)}
 .lightbox-inner{padding-inline:4px}
 }
 @media(max-width:350px){.brand>span:last-child{font-size:.68rem}.header-cta{padding:7px}.hero-actions{grid-template-columns:1fr}.nav a{font-size:.59rem}}
+
+/* Published project status */
+.project-status.status-live{display:inline-flex;align-items:center;gap:7px;color:#9be1ba;background:#79d7a410;border-color:#79d7a440}.status-live::before{content:"";width:6px;height:6px;border-radius:50%;background:#79d7a4;flex:none}
