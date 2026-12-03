@@ -2,7 +2,9 @@
 
 **Desenvolvimento Full Stack · Aplicações web · Sistemas de gestão**
 
-Sou estudante de Ciência da Computação e desenvolvedor independente. Desenvolvo soluções digitais sob medida, com foco em funcionalidade, segurança e experiência do usuário.
+Desenvolvo aplicações web, sistemas de gestão e plataformas digitais, integrando tecnologia, design e regras de negócio. Meu foco é criar soluções funcionais, com atenção à segurança, ao desempenho e à experiência do usuário.
+
+**Formação acadêmica:** graduação em Ciência da Computação em andamento.
 
 [Conheça meu portfólio online](https://richardalexandre007.github.io/richard-alexandre/)
 
