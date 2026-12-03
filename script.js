@@ -43,7 +43,17 @@ controls.forEach((button) => {
     }
 
     preview.dataset.theme = button.dataset.project;
-    preview.querySelector("h2").textContent = project.title;
+    const heading = preview.querySelector("h2");
+    heading.textContent = project.title;
+    if (button.dataset.project === "magenta") {
+      const logo = document.createElement("img");
+      logo.src = "https://www.papermagenta.com.br/magenta-wordmark.png";
+      logo.alt = "Magenta";
+      logo.width = 210;
+      logo.height = 63;
+      logo.addEventListener("error", () => { if (heading.contains(logo)) heading.textContent = project.title; });
+      heading.replaceChildren(logo);
+    }
     preview.querySelector(".preview-kicker").textContent = project.label;
     preview.querySelector(".preview-description").textContent = project.text;
 
