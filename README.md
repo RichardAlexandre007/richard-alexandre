@@ -1,15 +1,63 @@
-# Richard Alexandre | Portfólio
+# Richard Alexandre | Portfólio profissional
 
-Portfólio profissional de desenvolvimento web freelancer.
+**Desenvolvimento Full Stack · Aplicações web · Sistemas de gestão**
 
-Site publicado:
-https://richardalexandre007.github.io/richard-alexandre/
+Sou estudante de Ciência da Computação e desenvolvedor independente. Desenvolvo soluções digitais sob medida, com foco em funcionalidade, segurança e experiência do usuário.
+
+[Conheça meu portfólio online](https://richardalexandre007.github.io/richard-alexandre/)
 
 ## Projetos em destaque
 
-- Trufas Ponta Negra
-- NailFlow
+### OficinaPro — Gestão automotiva
 
-## Tecnologias
+Sistema desktop para oficinas e autopeças, em desenvolvimento.
 
-HTML, CSS, JavaScript, React, Vite, Node.js, Express, SQLite, JWT e SEO.
+- Clientes e veículos
+- Peças e estoque
+- Orçamentos e serviços
+- Financeiro e relatórios
+
+**Tecnologias:** React, TypeScript, Electron e SQLite.
+
+### Magenta — E-commerce de papelaria e literatura
+
+Plataforma full stack em desenvolvimento, com catálogo de produtos, pagamentos via Pix e cartão, gestão de pedidos e estoque, autenticação em duas etapas e painel administrativo.
+
+**Tecnologias:** Next.js, Node.js, PostgreSQL, Mercado Pago, Railway e Better Auth.
+
+[Conhecer o Magenta](https://papermagenta.com.br/)
+
+## Serviços
+
+- Sites profissionais e responsivos
+- Plataformas de comércio eletrônico
+- Sistemas de gestão e aplicações desktop
+- Dashboards e painéis administrativos
+
+## Sobre este repositório
+
+Código-fonte do portfólio, desenvolvido com HTML, CSS e JavaScript e publicado no GitHub Pages. Inclui design responsivo, navegação interativa, recursos de acessibilidade e metadados de SEO.
+
+| Arquivo | Finalidade |
+| --- | --- |
+| index.html | Estrutura do site |
+| styles.css | Estilização e responsividade |
+| script.js | Interações |
+| favicon.svg | Identidade visual |
+| README.md | Documentação |
+
+## Executar localmente
+
+```bash
+git clone https://github.com/RichardAlexandre007/richard-alexandre.git
+cd richard-alexandre
+```
+
+Abra o arquivo `index.html` no navegador ou utilize um servidor estático local. Não é necessário instalar dependências.
+
+## Contato
+
+Disponível para projetos, parcerias e oportunidades profissionais.
+
+- [GitHub](https://github.com/RichardAlexandre007)
+- [Portfólio e contato](https://richardalexandre007.github.io/richard-alexandre/#contato)
