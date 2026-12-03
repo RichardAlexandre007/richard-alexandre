@@ -122,3 +122,10 @@ h2{font-size:clamp(1.8rem,7vw,2.5rem)}
 
 /* Published project status */
 .project-status.status-live{display:inline-flex;align-items:center;gap:7px;color:#9be1ba;background:#79d7a410;border-color:#79d7a440}.status-live::before{content:"";width:6px;height:6px;border-radius:50%;background:#79d7a4;flex:none}
+
+/* Live project indicator */
+.project-status.status-live{transition:background .25s,border-color .25s,box-shadow .25s}
+.status-live::before{animation:live-pulse 2.4s ease-out infinite}
+@keyframes live-pulse{0%{box-shadow:0 0 0 0 #79d7a480}75%,100%{box-shadow:0 0 0 7px #79d7a400}}
+@media(hover:hover) and (pointer:fine){.project-card:hover .status-live,.status-live:hover{background:#79d7a41c;border-color:#79d7a488;box-shadow:0 0 16px #79d7a420}}
+@media(prefers-reduced-motion:reduce){.status-live::before{animation:none}.project-status.status-live{transition:none}}
